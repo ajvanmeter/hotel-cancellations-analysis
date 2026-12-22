@@ -2,7 +2,7 @@
 
 An analysis of 119,208 hotel bookings to find out what is linked to cancellations and how management could reduce lost revenue. The data covers a city hotel and a resort hotel in Portugal from 2015 to 2017.
 
-**[View the full analysis notebook](hotel-cancellations-analysis.ipynb)**
+**[View the full analysis notebook](Hotel_Cancellations_Project.ipynb)**
 
 ## Key Findings
 
